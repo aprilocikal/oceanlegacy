@@ -129,15 +129,17 @@ export default function InteractiveMap() {
               {/* Decorative Map */}
               <div style={{
                 backgroundImage: `url(${indonesiaMap})`,
-                backgroundSize: 'cover',
+                backgroundSize: '100% 100%',
                 backgroundPosition: 'center',
-                border: '1px solid rgba(255, 255, 255, 0.1)',
+                backgroundRepeat: 'no-repeat',
+                border: '1px solid rgba(255, 255, 255, 0.12)',
                 borderRadius: '1.5rem',
                 minHeight: '380px',
                 position: 'relative',
                 marginBottom: '1.5rem',
                 overflow: 'hidden',
-                boxShadow: 'inset 0 0 40px rgba(0,0,0,0.6)',
+                boxShadow: 'inset 0 0 40px rgba(0,0,0,0.8)',
+                backgroundColor: '#030712', // Pure deep dark background
               }}>
                 <span style={{
                   position: 'absolute',
