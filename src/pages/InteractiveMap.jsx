@@ -23,7 +23,7 @@ const regions = [
     traditions: ['Hajat Laut', 'Festival Nelayan', 'Sedekah Laut'],
     stories: ['Legenda Pantai Selatan', 'Kisah Para Nelayan Pangandaran'],
     knowledge_items: ['Membaca cuaca dari awan', 'Musim ikan layur', 'Teknik menjala tradisional'],
-    coords: { x: '25%', y: '68%' },
+    coords: { x: '36.5%', y: '68.5%' },
   },
   {
     id: 'makassar', name: 'Makassar', province: 'Sulawesi Selatan',
@@ -32,7 +32,7 @@ const regions = [
     traditions: ['Pelayaran Pinisi', 'Festival Bugis', 'Upacara Andeguru'],
     stories: ['Kisah Pelaut Bugis', 'Legenda Sawerigading', 'Cerita Kapal Pinisi'],
     knowledge_items: ['Navigasi bintang tradisional', 'Pembuatan kapal Pinisi', 'Pola angin musim'],
-    coords: { x: '58%', y: '58%' },
+    coords: { x: '58.5%', y: '64.5%' },
   },
   {
     id: 'raja-ampat', name: 'Raja Ampat', province: 'Papua Barat Daya',
@@ -41,7 +41,7 @@ const regions = [
     traditions: ['Sasi Laut', 'Ritual Pemanggil Ikan', 'Pesta Nelayan Raja Ampat'],
     stories: ['Legenda Pulau Misool', 'Kisah Penjaga Terumbu Karang'],
     knowledge_items: ['Sistem Sasi untuk konservasi', 'Pengenalan spesies ikan endemik', 'Navigasi antar pulau'],
-    coords: { x: '85%', y: '42%' },
+    coords: { x: '78.5%', y: '51.5%' },
   },
   {
     id: 'maluku', name: 'Maluku', province: 'Maluku',
@@ -50,7 +50,7 @@ const regions = [
     traditions: ['Festival Pukul Sapu', 'Meti Kei', 'Upacara Cuci Negeri'],
     stories: ['Kisah Kapitan Pattimura', 'Legenda Bandanaira', 'Cerita Pelaut Banda'],
     knowledge_items: ['Rempah-rempah pesisir', 'Teknik menangkap ikan tuna', 'Navigasi antar kepulauan'],
-    coords: { x: '76%', y: '55%' },
+    coords: { x: '73.5%', y: '59.5%' },
   },
   {
     id: 'bali', name: 'Bali', province: 'Bali',
@@ -59,7 +59,7 @@ const regions = [
     traditions: ['Upacara Melasti', 'Ngaben di Pesisir', 'Festival Jukung'],
     stories: ['Legenda Tanah Lot', 'Kisah Nelayan Jimbaran'],
     knowledge_items: ['Ritual sebelum melaut', 'Pembuatan jukung tradisional', 'Sistem subak pesisir'],
-    coords: { x: '42%', y: '75%' },
+    coords: { x: '49%', y: '71%' },
   },
   {
     id: 'madura', name: 'Madura', province: 'Jawa Timur',
@@ -68,7 +68,7 @@ const regions = [
     traditions: ['Karapan Sapi Pesisir', 'Festival Nelayan Madura', 'Tradisi Rokat Tase'],
     stories: ['Legenda Madura', 'Kisah Nelayan Tangguh Madura'],
     knowledge_items: ['Teknik memancing di laut dalam', 'Membaca arus laut', 'Pembuatan perahu kayu'],
-    coords: { x: '38%', y: '70%' },
+    coords: { x: '45.5%', y: '69.5%' },
   },
 ];
 

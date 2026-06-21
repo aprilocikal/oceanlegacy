@@ -265,10 +265,10 @@ export default function Home() {
             }}>
               {/* Decorative dots for map */}
               {[
-                { top: '68%', left: '25%', name: 'Pangandaran' },
-                { top: '58%', left: '58%', name: 'Makassar' },
-                { top: '42%', left: '85%', name: 'Raja Ampat' },
-                { top: '55%', left: '76%', name: 'Maluku' },
+                { top: '68.5%', left: '36.5%', name: 'Pangandaran' },
+                { top: '64.5%', left: '58.5%', name: 'Makassar' },
+                { top: '51.5%', left: '78.5%', name: 'Raja Ampat' },
+                { top: '59.5%', left: '73.5%', name: 'Maluku' },
               ].map((dot, i) => (
                 <div
                   key={i}
