@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import heroBg from '../assets/hero_background.png';
+import indonesiaMap from '../assets/indonesia_map.png';
 import {
   BookOpen,
   Palmtree,
@@ -249,23 +250,25 @@ export default function Home() {
           }}>
             {/* Decorative Map Area */}
             <div style={{
-              background: 'linear-gradient(135deg, rgba(6,182,212,0.08), rgba(11,79,108,0.3))',
+              backgroundImage: `url(${indonesiaMap})`,
+              backgroundSize: '100% 100%',
+              backgroundPosition: 'center',
+              backgroundRepeat: 'no-repeat',
+              backgroundColor: '#030712', // Pure deep dark background
               borderRadius: '1rem',
-              minHeight: '280px',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              marginBottom: '2rem',
-              border: '1px dashed rgba(6,182,212,0.3)',
+              minHeight: '380px',
               position: 'relative',
               overflow: 'hidden',
+              border: '1px solid rgba(255, 255, 255, 0.12)',
+              boxShadow: 'inset 0 0 40px rgba(0,0,0,0.8)',
+              marginBottom: '2rem',
             }}>
               {/* Decorative dots for map */}
               {[
-                { top: '35%', left: '22%', name: 'Pangandaran' },
-                { top: '45%', left: '55%', name: 'Makassar' },
-                { top: '30%', left: '75%', name: 'Raja Ampat' },
-                { top: '55%', left: '72%', name: 'Maluku' },
+                { top: '68%', left: '25%', name: 'Pangandaran' },
+                { top: '58%', left: '58%', name: 'Makassar' },
+                { top: '42%', left: '85%', name: 'Raja Ampat' },
+                { top: '55%', left: '76%', name: 'Maluku' },
               ].map((dot, i) => (
                 <div
                   key={i}
@@ -298,9 +301,18 @@ export default function Home() {
                   </div>
                 </div>
               ))}
-              <div style={{ textAlign: 'center', color: 'rgba(255,255,255,0.4)', pointerEvents: 'none' }}>
-                <Map size={48} color="#06B6D4" style={{ marginBottom: '0.5rem' }} />
-                <p style={{ fontSize: '0.9rem' }}>Klik titik di peta untuk melihat detail</p>
+              <div style={{
+                position: 'absolute',
+                top: '50%',
+                left: '50%',
+                transform: 'translate(-50%, -50%)',
+                textAlign: 'center',
+                color: 'rgba(255,255,255,0.25)',
+                pointerEvents: 'none',
+                zIndex: 5
+              }}>
+                <Map size={48} color="#06B6D4" style={{ marginBottom: '0.5rem', opacity: 0.4 }} />
+                <p style={{ fontSize: '0.9rem', fontWeight: 600 }}>Klik titik di peta untuk melihat detail</p>
               </div>
             </div>
 
